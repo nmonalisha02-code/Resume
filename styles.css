@@ -1,0 +1,310 @@
+/* Enhanced styles.css - Pastel Version */
+:root {
+    /* --- Pastel Color Variables --- */
+    --primary-color: #a797e6; /* Soft Lavender - Professional Header */
+    --secondary-color: #F9B7A6; /* Muted Peach - Accent for CTAs and Active State */
+    --text-dark: #49535D; /* Darker Text for Readability (Charcoal Gray) */
+    --text-light: #FEFEFE; /* Light Text (Off-White) */
+    --background-light: #FAFAEB; /* Very Light Cream Background */
+    --background-card: #FFFCF9; /* Lightest Pink Card Background */
+    --shadow-light: 0 6px 15px rgba(0, 0, 0, 0.05); /* Softer Shadow */
+    --transition-speed: 0.3s;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+    transition: background-color var(--transition-speed);
+}
+
+/* Header & Navigation */
+header {
+    background: var(--primary-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Adjusted shadow for pastel */
+    padding: 1.2em 0;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.main-nav a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 0.8em 1.5em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+.main-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.25); /* Slightly brighter hover */
+    color: white;
+}
+
+.main-nav .active {
+    background-color: var(--secondary-color);
+    /* Softer shadow using the pastel secondary color */
+    box-shadow: 0 2px 5px rgba(249, 183, 166, 0.6); 
+    color: var(--text-dark); /* Dark text on light accent for contrast */
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1000px;
+    margin: 3em auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.8em;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+h1 { font-size: 2.5em; }
+h2 { font-size: 1.8em; border-bottom: 2px solid var(--secondary-color); padding-bottom: 5px; }
+h3 { font-size: 1.3em; color: var(--text-dark); }
+
+section {
+    background: var(--background-card);
+    padding: 2.5em;
+    margin-bottom: 2.5em;
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    transition: transform var(--transition-speed);
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /* Slightly stronger hover shadow */
+}
+
+/* Home Page Specifics */
+.intro-section {
+    text-align: center;
+    padding: 4em;
+}
+
+.profile-image img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1.5em;
+    border: 5px solid var(--secondary-color);
+    /* Updated glow to match the new secondary color */
+    box-shadow: 0 0 0 8px rgba(249, 183, 166, 0.4); 
+}
+
+.tagline {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1em;
+}
+
+/* Objective Box - New Styling */
+.objective-box {
+    /* Using the new soft mint green for the box background */
+    background-color: #EBF5F3; 
+    padding: 1.5em;
+    margin: 2em auto;
+    border-radius: 8px;
+    /* Updated border color */
+    border-left: 5px solid var(--secondary-color); 
+    text-align: left;
+    max-width: 80%;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.objective-box h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+    font-size: 1.1em;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 1em 2em;
+    text-decoration: none;
+    border-radius: 50px; /* Pill shape */
+    margin-top: 1.5em;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: background-color var(--transition-speed), transform 0.2s, box-shadow var(--transition-speed);
+    border: none;
+    cursor: pointer;
+}
+
+/* Primary CTA (Projects) */
+.cta-button.primary-cta {
+    background-color: var(--secondary-color);
+    color: var(--text-dark); /* Dark text on light button for contrast */
+    border: 2px solid var(--secondary-color);
+    margin-right: 15px; 
+}
+
+.cta-button.primary-cta:hover {
+    /* A slightly deeper/more saturated pastel on hover */
+    background-color: #F7A890; 
+    transform: translateY(-3px);
+    /* Updated shadow color */
+    box-shadow: 0 5px 15px rgba(249, 183, 166, 0.8); 
+}
+
+/* Secondary CTA (Skills) - Less emphasis */
+.cta-button.secondary-cta {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.cta-button.secondary-cta:hover {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    transform: translateY(-2px);
+}
+
+
+/* Resume Page Specifics */
+.resume-main article {
+    margin-bottom: 1.5em;
+    padding-left: 20px;
+    /* Updated border color */
+    border-left: 4px solid var(--secondary-color);
+}
+
+.personal-info table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+}
+
+.personal-info th, .personal-info td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee; /* Lighter border */
+    text-align: left;
+}
+
+.personal-info th {
+    background-color: var(--background-light);
+    font-weight: 600;
+    width: 30%;
+}
+
+.skills ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills li {
+    background: var(--primary-color);
+    color: var(--text-light);
+    padding: 8px 15px;
+    border-radius: 20px; /* Rounded chips */
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+.skills li:hover {
+    background-color: var(--secondary-color);
+    color: var(--text-dark); /* Dark text on light accent */
+}
+
+/* Contact Page Specifics (Form) */
+#contactForm {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    /* Updated focus color */
+    border-color: var(--secondary-color); 
+    box-shadow: 0 0 5px rgba(249, 183, 166, 0.7);
+    outline: none;
+}
+
+#validation-message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Keeping validation colors strong for clear feedback */
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1.5em 0;
+    background: var(--primary-color);
+    color: var(--text-light);
+    margin-top: 3em;
+    font-size: 0.9em;
+}
+
+/* JavaScript Interactivity Enhancements */
+.animate-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
